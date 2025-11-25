@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtualenv
+venv/
+.env/
+.env.*.json
+
+# PyCharm / VSCode
+.idea/
+.vscode/
+
+# Logs
+logs/*.log
+
+# pytest
+.pytest_cache/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
